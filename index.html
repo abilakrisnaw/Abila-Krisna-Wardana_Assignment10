@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wisata Pulau Jawa</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Montserrat', sans-serif; }
+    .navbar { background-color: #5B2C8E !important; }
+    .navbar-brand, .nav-link { color: #e0d4f5 !important; }
+    .nav-link:hover, .navbar-brand:hover { color: #fff !important; }
+    .navbar-toggler { border-color: #e0d4f5; }
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28224,212,245,1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+    .site-header { background-color: #7B68EE; }
+    .card-border-purple { border-left: 4px solid #7B68EE !important; }
+    .text-purple { color: #6A5ACD !important; }
+    .text-purple-light { color: #7B68EE !important; }
+    .table thead { background-color: #7B68EE; }
+    .table-striped > tbody > tr:nth-of-type(even) > * { background-color: #f0ecf8; }
+    footer { background-color: #5B2C8E; }
+    .h2-divider {
+      border-bottom: 1px solid #e8e0f0;
+      padding-bottom: 8px;
+      margin-bottom: 12px;
+    }
+  </style>
+</head>
+<body class="bg-light">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Wisata Pulau Jawa</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active fw-medium" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium" href="map.html">Map</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Header -->
+  <div class="site-header text-white text-center py-5">
+    <div class="container">
+      <h1 class="fw-bold fs-2">Wisata Pulau Jawa</h1>
+      <p class="fst-italic text-white-50 mb-0">Website untuk melihat data sebaran wisata budaya dan wisata alam di Pulau Jawa</p>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="container py-4">
+
+    <!-- Tentang Proyek -->
+    <div class="card border-0 shadow-sm mb-4 card-border-purple">
+      <div class="card-body p-4">
+        <h2 class="text-purple fw-semibold fs-5 h2-divider">Tentang Proyek</h2>
+        <p>
+          <strong>Pulau Jawa</strong> merupakan salah satu pulau di Indonesia yang memiliki
+          kekayaan wisata yang sangat beragam, mulai dari <u>wisata budaya dan sejarah</u> hingga
+          <u>wisata alam</u>. Pulau ini menjadi rumah bagi berbagai peninggalan kerajaan Hindu-Buddha
+          seperti Candi Borobudur dan Candi Prambanan, serta memiliki bentang alam yang luar biasa
+          dari ujung barat Banten hingga ujung timur Banyuwangi.
+        </p>
+        <p>
+          Proyek ini bertujuan untuk menyajikan data sebaran objek wisata di seluruh kabupaten/kota
+          di Pulau Jawa. Data mencakup <em>wisata budaya</em> seperti candi, museum, keraton, dan
+          situs bersejarah, serta <em>wisata alam</em> seperti pantai, gunung, air terjun, dan taman
+          nasional.<br>
+          Dengan adanya data ini, diharapkan dapat menjadi <strong>referensi</strong> bagi wisatawan dalam
+          menentukan tujuan perjalanan maupun bagi pemerintah daerah dalam mengembangkan potensi
+          pariwisata di wilayahnya masing-masing.
+        </p>
+        <p class="mb-0">
+          Total terdapat <strong>119 kabupaten/kota</strong> yang tercatat di Pulau Jawa dengan
+          ribuan titik objek wisata. Kabupaten <em>Bogor</em> tercatat memiliki jumlah wisata
+          terbanyak yaitu 130 objek, diikuti oleh <em>Banyuwangi</em> dengan 97 objek dan
+          <em>Gunungkidul</em> dengan 85 objek wisata.
+        </p>
+      </div>
+    </div>
+
+    <!-- Jenis Wisata -->
+    <div class="card border-0 shadow-sm mb-4 card-border-purple">
+      <div class="card-body p-4">
+        <h2 class="text-purple fw-semibold fs-5 h2-divider">Jenis Wisata</h2>
+        <div class="row">
+          <div class="col-md-6">
+            <h3 class="text-purple-light fw-semibold" style="font-size:1rem;">Wisata Budaya dan Sejarah</h3>
+            <ul class="mb-3">
+              <li>Candi dan Situs Bersejarah</li>
+              <li>Museum dan Galeri Seni</li>
+              <li>Keraton dan Pura</li>
+              <li>Kampung Adat dan Tradisional</li>
+            </ul>
+          </div>
+          <div class="col-md-6">
+            <h3 class="text-purple-light fw-semibold" style="font-size:1rem;">Wisata Alam</h3>
+            <ol class="mb-3">
+              <li>Pantai dan Pesisir</li>
+              <li>Gunung dan Pegunungan</li>
+              <li>Air Terjun dan Danau</li>
+              <li>Taman Nasional dan Hutan Lindung</li>
+              <li>Goa dan Karst</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tabel Data -->
+    <div class="card border-0 shadow-sm mb-4 card-border-purple">
+      <div class="card-body p-4">
+        <h2 class="text-purple fw-semibold fs-5 h2-divider">Data Wisata per Kabupaten/Kota</h2>
+        <p>Berikut adalah data jumlah objek wisata budaya dan wisata alam di beberapa kabupaten/kota di Pulau Jawa:</p>
+        <div class="table-responsive">
+          <table class="table table-bordered table-hover table-striped align-middle">
+            <thead class="text-white">
+              <tr>
+                <th>No</th>
+                <th>Kabupaten/Kota</th>
+                <th>Wisata Budaya</th>
+                <th>Wisata Alam</th>
+                <th>Total</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>Adm. Kep. Seribu</td><td>1</td><td>8</td><td><strong>9</strong></td></tr>
+              <tr><td>2</td><td>Bandung</td><td>8</td><td>41</td><td><strong>49</strong></td></tr>
+              <tr><td>3</td><td>Bandung Barat</td><td>4</td><td>42</td><td><strong>46</strong></td></tr>
+              <tr><td>4</td><td>Banyuwangi</td><td>21</td><td>76</td><td><strong>97</strong></td></tr>
+              <tr><td>5</td><td>Bantul</td><td>27</td><td>39</td><td><strong>66</strong></td></tr>
+              <tr><td>6</td><td>Bogor</td><td>24</td><td>106</td><td><strong>130</strong></td></tr>
+              <tr><td>7</td><td>Blitar</td><td>42</td><td>40</td><td><strong>82</strong></td></tr>
+              <tr><td>8</td><td>Gunungkidul</td><td>24</td><td>61</td><td><strong>85</strong></td></tr>
+              <tr><td>9</td><td>Cianjur</td><td>14</td><td>57</td><td><strong>71</strong></td></tr>
+              <tr><td>10</td><td>Garut</td><td>10</td><td>47</td><td><strong>57</strong></td></tr>
+              <tr><td>11</td><td>Jepara</td><td>9</td><td>59</td><td><strong>68</strong></td></tr>
+              <tr><td>12</td><td>Kebumen</td><td>14</td><td>39</td><td><strong>53</strong></td></tr>
+              <tr><td>13</td><td>Kota Semarang</td><td>34</td><td>25</td><td><strong>59</strong></td></tr>
+              <tr><td>14</td><td>Kota Yogyakarta</td><td>20</td><td>32</td><td><strong>52</strong></td></tr>
+              <tr><td>15</td><td>Kota Surabaya</td><td>34</td><td>12</td><td><strong>46</strong></td></tr>
+              <tr><td>16</td><td>Kudus</td><td>8</td><td>48</td><td><strong>56</strong></td></tr>
+              <tr><td>17</td><td>Malang</td><td>26</td><td>17</td><td><strong>43</strong></td></tr>
+              <tr><td>18</td><td>Mojokerto</td><td>50</td><td>13</td><td><strong>63</strong></td></tr>
+              <tr><td>19</td><td>Purwakarta</td><td>18</td><td>42</td><td><strong>60</strong></td></tr>
+              <tr><td>20</td><td>Sleman</td><td>49</td><td>24</td><td><strong>73</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-muted fst-italic small mb-0">*Data di atas merupakan ringkasan dari 119 kabupaten/kota di Pulau Jawa</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center py-3">
+    <p class="mb-0 text-white-50 small">v.0.0.1 @AbilaKrisna | Copyright 2026</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
